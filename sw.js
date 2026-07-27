@@ -2,18 +2,18 @@
 // Estratégia:
 //  - cache-first para assets estáticos (CSS/JS/fontes/ícones/páginas do hub)
 //  - network-first com fallback de cache para dados dinâmicos (status.json)
-//  - fallback de navegação para /offline.html quando não há rede nem cache
+//  - fallback de navegação para /offline quando não há rede nem cache
 
-const VERSION = 'rs-hub-v1';
+const VERSION = 'rs-hub-v2';
 const STATIC_CACHE = VERSION + '-static';
 const DATA_CACHE = VERSION + '-data';
 
+// URLs limpas (vercel.json cleanUrls) — NÃO precachear *.html (308 → quebra cache.addAll)
 const PRECACHE_URLS = [
   '/',
-  '/index.html',
-  '/sobre.html',
-  '/metodologia.html',
-  '/offline.html',
+  '/sobre',
+  '/metodologia',
+  '/offline',
   '/css/style.css',
   '/js/app.js',
   '/manifest.json',
@@ -84,16 +84,23 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // navegação (HTML): cache-first com fallback de rede, e fallback final /offline.html
+  // navegação (HTML): cache-first com fallback de rede, e fallback final /offline
+  // redirect: 'follow' é obrigatório — requests de navigate chegam com redirect:'manual';
+  // com cleanUrls, /pagina.html → 308 /pagina; sem follow o browser mostra ERR_FAILED
   if (req.mode === 'navigate'){
     event.respondWith(
       caches.match(req)
-        .then((cached) => cached || fetch(req).then((res) => {
-          const clone = res.clone();
-          caches.open(STATIC_CACHE).then((cache) => cache.put(req, clone));
-          return res;
-        }))
-        .catch(() => caches.match('/offline.html'))
+        .then((cached) => {
+          if (cached) return cached;
+          return fetch(req.url, { redirect: 'follow' }).then((res) => {
+            if (res.ok) {
+              const clone = res.clone();
+              caches.open(STATIC_CACHE).then((cache) => cache.put(req.url, clone));
+            }
+            return res;
+          });
+        })
+        .catch(() => caches.match('/offline'))
     );
     return;
   }

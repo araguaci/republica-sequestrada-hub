@@ -63,7 +63,7 @@ Gerados programaticamente por `gen_icons.py` (Pillow, sem dependência de rede) 
 ## PWA — checklist de aceite
 
 - [x] `manifest.json` completo (name, short_name, start_url, display standalone, ícones 192/512 + maskable)
-- [x] Service worker: cache-first estáticos, network-first `status.json`, fallback `/offline.html`
+- [x] Service worker: cache-first estáticos, network-first `status.json`, fallback `/offline`
 - [x] Meta tags iOS/Android (`apple-mobile-web-app-*`, `theme-color`, apple-touch-icon 152/167/180)
 - [x] Banner de instalação customizado (`beforeinstallprompt`), dispensável por 30 dias via `localStorage`
 - [ ] Lighthouse PWA ≥ 90 — **rodar após deploy real** (não é possível medir Lighthouse contra `file://` ou ambiente sem rede; validar em produção)
