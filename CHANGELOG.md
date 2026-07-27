@@ -7,6 +7,10 @@ e este projeto adere a [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+### Added
+
+- Artigo X.com Articles do hub em `artigos/republica-sequestrada-hub-xarticle.md` (hero 1024×600).
+
 ### Fixed
 
 - Navegação para páginas internas quebrava com `ERR_FAILED`: `cleanUrls` no Vercel redireciona `*.html` → URL limpa (308), e o service worker interceptava a navegação com `redirect: manual`.
