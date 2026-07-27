@@ -1,0 +1,19 @@
+{
+  "_comment": "Mantido manualmente até que cada propriedade publique seu próprio /status.json (ver README). Datas no formato DD/MM/AAAA.",
+  "lawfare": {
+    "contagem": "1.700+ entradas",
+    "ultima_atualizacao": "26/07/2026"
+  },
+  "dragao-onca": {
+    "contagem": "17 capítulos · T-228→T-245",
+    "ultima_atualizacao": "26/07/2026"
+  },
+  "observatorio": {
+    "contagem": "225+ artefatos",
+    "ultima_atualizacao": "20/07/2026"
+  },
+  "gosurf": {
+    "contagem": "espelho + insights",
+    "ultima_atualizacao": "20/07/2026"
+  }
+}

@@ -2,7 +2,7 @@
 
 Portal de entrada para o ecossistema investigativo mantido por **@araguaci / Artes do Sul**. Não substitui nem republica nenhuma das quatro propriedades — aponta, resume e contextualiza.
 
-Site vivo (após deploy): `https://hub-araguaci.vercel.app/` (ajustar domínio conforme escolha final no Vercel).
+Site vivo: `https://republica-sequestrada-hub.vercel.app/`
 
 ## Arquitetura
 
