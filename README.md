@@ -2,7 +2,7 @@
 
 Portal de entrada para o ecossistema investigativo mantido por **@araguaci / Artes do Sul**. Não substitui nem republica nenhuma das quatro propriedades — aponta, resume e contextualiza.
 
-Site vivo: `https://republica-sequestrada-hub.vercel.app/`
+Site vivo (após deploy): `https://republica-sequestrada-hub.vercel.app/` (ajustar domínio conforme escolha final no Vercel).
 
 ## Arquitetura
 
@@ -63,21 +63,11 @@ Gerados programaticamente por `gen_icons.py` (Pillow, sem dependência de rede) 
 ## PWA — checklist de aceite
 
 - [x] `manifest.json` completo (name, short_name, start_url, display standalone, ícones 192/512 + maskable)
-- [x] Service worker: cache-first estáticos, network-first `status.json`, fallback `/offline`
+- [x] Service worker: cache-first estáticos, network-first `status.json`, fallback `/offline.html`
 - [x] Meta tags iOS/Android (`apple-mobile-web-app-*`, `theme-color`, apple-touch-icon 152/167/180)
 - [x] Banner de instalação customizado (`beforeinstallprompt`), dispensável por 30 dias via `localStorage`
 - [ ] Lighthouse PWA ≥ 90 — **rodar após deploy real** (não é possível medir Lighthouse contra `file://` ou ambiente sem rede; validar em produção)
 - [x] Home + Sobre + Metodologia funcionam 100% offline após a primeira visita (precache em `sw.js`)
-
-## Changelog
-
-Histórico de mudanças em [`CHANGELOG.md`](./CHANGELOG.md) ([Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) + SemVer).
-
-**Como manter:**
-1. Durante o desenvolvimento, anote em `[Unreleased]` (Added / Changed / Fixed / Removed).
-2. No release, mova o bloco para uma versão `X.Y.Z` com data `AAAA-MM-DD`.
-3. Atualize os links de comparação no rodapé do arquivo.
-4. Faça bump do `VERSION` em `sw.js` sempre que mudar precache ou estratégia de cache (ex.: `rs-hub-v2` → `v3`).
 
 ## Licença
 
