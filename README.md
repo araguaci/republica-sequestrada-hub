@@ -69,7 +69,16 @@ Gerados programaticamente por `gen_icons.py` (Pillow, sem dependência de rede) 
 - [ ] Lighthouse PWA ≥ 90 — **rodar após deploy real** (não é possível medir Lighthouse contra `file://` ou ambiente sem rede; validar em produção)
 - [x] Home + Sobre + Metodologia funcionam 100% offline após a primeira visita (precache em `sw.js`)
 
+## Changelog
+
+Histórico de mudanças em [`CHANGELOG.md`](./CHANGELOG.md) ([Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) + SemVer).
+
+**Como manter:**
+1. Durante o desenvolvimento, anote em `[Unreleased]` (Added / Changed / Fixed / Removed).
+2. No release, mova o bloco para uma versão `X.Y.Z` com data `AAAA-MM-DD`.
+3. Atualize os links de comparação no rodapé do arquivo.
+4. Faça bump do `VERSION` em `sw.js` sempre que mudar precache ou estratégia de cache (ex.: `rs-hub-v2` → `v3`).
+
 ## Licença
 
 CC0 1.0 Universal — domínio público, sem exceções, sem áreas pagas. Consistente com o princípio metodológico do corpus principal (P12 — Paywall Existencial): monetizar o hub replicaria o mecanismo que o corpus documenta.
-# republica-sequestrada-hub

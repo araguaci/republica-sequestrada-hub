@@ -1,0 +1,33 @@
+# Changelog
+
+Todas as mudanças notáveis deste projeto são documentadas neste arquivo.
+
+O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/),
+e este projeto adere a [Semantic Versioning](https://semver.org/lang/pt-BR/).
+
+## [Unreleased]
+
+### Fixed
+
+- Navegação para páginas internas quebrava com `ERR_FAILED`: `cleanUrls` no Vercel redireciona `*.html` → URL limpa (308), e o service worker interceptava a navegação com `redirect: manual`.
+- Precache do SW deixou de solicitar `*.html` (308 quebrava `cache.addAll`); passa a precachear `/sobre`, `/metodologia`, `/offline`.
+- Handler de navegação do SW agora usa `fetch(..., { redirect: 'follow' })`.
+
+### Changed
+
+- Links internos, canonicals, `sitemap.xml` e atalho do `manifest.json` alinhados às URLs limpas (`/metodologia`, `/sobre`).
+- Cache do service worker bumpado para `rs-hub-v2` (invalida caches antigos nos clientes).
+
+## [1.0.0] — 2026-07-27
+
+### Added
+
+- Hub estático (HTML/CSS/JS vanilla) com home, Sobre, Metodologia e fallback offline.
+- PWA: `manifest.json`, service worker (`rs-hub-v1`), banner de instalação, ícones/selo institucional.
+- `status.json` consumido pelos cards de propriedades na home.
+- Deploy Vercel (`vercel.json` com `cleanUrls`, headers de cache).
+- Domínio canônico: `https://republica-sequestrada-hub.vercel.app/`.
+- Script `gen_icons.py` (Pillow) para gerar o selo RS em múltiplos tamanhos.
+
+[Unreleased]: https://github.com/araguaci/republica-sequestrada-hub/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/araguaci/republica-sequestrada-hub/releases/tag/v1.0.0
