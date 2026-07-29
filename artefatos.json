@@ -306,6 +306,40 @@
       ]
     },
     {
+      "id": "sabor",
+      "titulo": "Rotulagem / Sabor Brazil",
+      "descricao": "Catálogo aberto: o que a embalagem sugere vs. a denominação legal. Fontes auditáveis; hipótese não vira fato sem prova.",
+      "accent": "var(--c-sabor)",
+      "propriedade": {
+        "nome": "Sabor Brazil",
+        "url": "https://sabor-brazil.vercel.app/",
+        "nota": "Rotulagem · regulatório · institucional"
+      },
+      "itens": [
+        {
+          "titulo": "Catálogo Sabor Brazil",
+          "url": "https://sabor-brazil.vercel.app/",
+          "importancia": "critico",
+          "alerta": "Ponto de entrada · nada é o que parece",
+          "readTime": "ao vivo"
+        },
+        {
+          "titulo": "§ Rotulagem — 7 entradas",
+          "url": "https://sabor-brazil.vercel.app/",
+          "importancia": "alto",
+          "alerta": "Calabresa tipo · sabor chocolate · mistura láctea · bebida láctea…",
+          "readTime": "catálogo"
+        },
+        {
+          "titulo": "§ Regulatório & institucional — 2 entradas",
+          "url": "https://sabor-brazil.vercel.app/",
+          "importancia": "atencao",
+          "alerta": "Casos contestados / institucionais com fonte",
+          "readTime": "catálogo"
+        }
+      ]
+    },
+    {
       "id": "gosurf",
       "titulo": "Espelho gosurf",
       "descricao": "Insights curtos e mapas derivados do corpus — acompanhar sem abrir o timeline inteiro.",
