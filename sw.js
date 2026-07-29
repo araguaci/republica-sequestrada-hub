@@ -1,10 +1,10 @@
 // República Sequestrada — Service Worker
 // Estratégia:
 //  - cache-first para assets estáticos (CSS/JS/fontes/ícones/páginas do hub)
-//  - network-first com fallback de cache para dados dinâmicos (status.json)
+//  - network-first com fallback de cache para dados dinâmicos (status.json, artefatos.json)
 //  - fallback de navegação para /offline quando não há rede nem cache
 
-const VERSION = 'rs-hub-v2';
+const VERSION = 'rs-hub-v3';
 const STATIC_CACHE = VERSION + '-static';
 const DATA_CACHE = VERSION + '-data';
 
@@ -13,9 +13,11 @@ const PRECACHE_URLS = [
   '/',
   '/sobre',
   '/metodologia',
+  '/artefatos',
   '/offline',
   '/css/style.css',
   '/js/app.js',
+  '/js/artefatos.js',
   '/manifest.json',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
@@ -41,7 +43,7 @@ self.addEventListener('activate', (event) => {
 });
 
 function isDataRequest(url){
-  return url.pathname.endsWith('status.json');
+  return url.pathname.endsWith('status.json') || url.pathname.endsWith('artefatos.json');
 }
 
 function isStaticAsset(url){

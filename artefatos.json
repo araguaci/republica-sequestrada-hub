@@ -1,0 +1,343 @@
+{
+  "atualizado": "29/07/2026",
+  "fonte": "https://gosurf.site/pages.json",
+  "temas": [
+    {
+      "id": "lawfare",
+      "titulo": "Lawfare / captura judicial",
+      "descricao": "Corpus principal e leituras que nomeiam mecanismos de guerra jurídica e extração institucional.",
+      "accent": "var(--c-lawfare)",
+      "propriedade": {
+        "nome": "Lawfare Timeline",
+        "url": "https://lawfare-timeline.vercel.app/",
+        "nota": "1.700+ entradas · 1990–2026"
+      },
+      "itens": [
+        {
+          "titulo": "Arquitetura Sistêmica P01–P12 — Método e Ancoragem",
+          "url": "https://gosurf.site/arquitetura-sistemica-p01-p12.html",
+          "importancia": "critico",
+          "alerta": "Padrões do corpus com ancoragem verificada — porta de entrada metodológica",
+          "readTime": "14 min"
+        },
+        {
+          "titulo": "Arquitetura da Miséria — Dossiê Estrutural",
+          "url": "https://gosurf.site/arquitetura-da-miseria.html",
+          "importancia": "critico",
+          "alerta": "Extração fiscal × pobreza estrutural — tese sistêmica",
+          "readTime": "21 min"
+        },
+        {
+          "titulo": "Cadeia de Influência USAID → TSE 2022",
+          "url": "https://gosurf.site/cadeia-influencia-usaid-tse-2022.html",
+          "importancia": "alto",
+          "alerta": "Lawfare eleitoral · 8 camadas · fontes primárias",
+          "readTime": "16 min"
+        },
+        {
+          "titulo": "ESCUDO — O Consenso que Protegeu o Sistema",
+          "url": "https://gosurf.site/escudo-consenso-moraes.html",
+          "importancia": "alto",
+          "alerta": "Consenso institucional como blindagem",
+          "readTime": "18 min"
+        },
+        {
+          "titulo": "Dosimetria Simbólica de Calendário",
+          "url": "https://gosurf.site/dosimetria-simbolica-calendario.html",
+          "importancia": "alto",
+          "alerta": "Decisões gravosas × calendário simbólico 2021–2026",
+          "readTime": "11 min"
+        },
+        {
+          "titulo": "TJMG × Banco Master — Blindagem Civil",
+          "url": "https://gosurf.site/tjmg-master-blindagem-civil.html",
+          "importancia": "atencao",
+          "alerta": "Caso em evolução · acesso à justiça",
+          "readTime": "14 min"
+        },
+        {
+          "titulo": "Transporte · Poder · PCC",
+          "url": "https://gosurf.site/transporte-poder-pcc.html",
+          "importancia": "atencao",
+          "alerta": "Cadeia FEBEM → SPTrans → STF · IDs 1512–1515",
+          "readTime": "16 min"
+        },
+        {
+          "titulo": "O Brasil ao Contrário de Sun Tzu",
+          "url": "https://gosurf.site/brasil-ao-contrario-de-suntzu.html",
+          "importancia": "contexto",
+          "alerta": "Leitura curta · cinco inversões com fonte",
+          "readTime": "3 min"
+        }
+      ]
+    },
+    {
+      "id": "dragao-onca",
+      "titulo": "Brasil × China",
+      "descricao": "Série O Dragão e a Onça — soberania na conta do governador, testada em UFs e eixos federal/jurídico/diplomático.",
+      "accent": "var(--c-dragao)",
+      "propriedade": {
+        "nome": "O Dragão e a Onça",
+        "url": "https://odragaoeaonca.vercel.app/",
+        "nota": "17 capítulos · T-228→T-245"
+      },
+      "itens": [
+        {
+          "titulo": "Síntese Final — cross-state",
+          "url": "https://gosurf.site/dragao-onca-sintese-final-cross-state.html",
+          "importancia": "critico",
+          "alerta": "Ponto de entrada · 12 estados · Amapá + RJ",
+          "readTime": "12 min"
+        },
+        {
+          "titulo": "Síntese Comparativa (v1 atualizada)",
+          "url": "https://gosurf.site/dragao-onca-sintese.html",
+          "importancia": "critico",
+          "alerta": "12 UFs + eixos · T-245 · ~150 posts",
+          "readTime": "12 min"
+        },
+        {
+          "titulo": "PL 2.780/2024 — Minerais Críticos",
+          "url": "https://gosurf.site/dragao-onca-pl2780.html",
+          "importancia": "critico",
+          "alerta": "Elo legislativo central da série",
+          "readTime": "9 min"
+        },
+        {
+          "titulo": "Braço Jurídico",
+          "url": "https://gosurf.site/dragao-onca-braco-juridico.html",
+          "importancia": "alto",
+          "alerta": "Marco temporal · ADI 7919 · arquitetura legal",
+          "readTime": "9 min"
+        },
+        {
+          "titulo": "Braço Diplomático",
+          "url": "https://gosurf.site/dragao-onca-braco-diplomatico.html",
+          "importancia": "alto",
+          "alerta": "6 eventos federais 2025–2026 · WAICO",
+          "readTime": "10 min"
+        },
+        {
+          "titulo": "Rio de Janeiro — Porto do Açu",
+          "url": "https://gosurf.site/dragao-onca-rj.html",
+          "importancia": "atencao",
+          "alerta": "Infra crítica de exportação · T-245",
+          "readTime": "5 min"
+        },
+        {
+          "titulo": "Pará — Ferrovia / COP30",
+          "url": "https://gosurf.site/dragao-onca-para.html",
+          "importancia": "atencao",
+          "alerta": "CCCC/Vale · exclusão popular documentada",
+          "readTime": "9 min"
+        },
+        {
+          "titulo": "Goiás — terras raras",
+          "url": "https://gosurf.site/dragao-onca-goias.html",
+          "importancia": "atencao",
+          "alerta": "Pivô 2025–2026 EUA/Japão · instrumentalização eleitoral",
+          "readTime": "16 min"
+        },
+        {
+          "titulo": "Minas Gerais — Vale do Lítio",
+          "url": "https://gosurf.site/dragao-onca-minas-gerais.html",
+          "importancia": "atencao",
+          "alerta": "Ativo ocidental × capital chinês paralelo",
+          "readTime": "13 min"
+        },
+        {
+          "titulo": "Amazonas — Taboca / Waimiri Atroari",
+          "url": "https://gosurf.site/dragao-onca-amazonas.html",
+          "importancia": "atencao",
+          "alerta": "Contaminação denunciada · cluster PIM",
+          "readTime": "9 min"
+        },
+        {
+          "titulo": "São Paulo — CRRC",
+          "url": "https://gosurf.site/dragao-onca-sao-paulo.html",
+          "importancia": "contexto",
+          "alerta": "Material rodante · 5 eventos",
+          "readTime": "7 min"
+        },
+        {
+          "titulo": "Bahia — Ponte Salvador–Itaparica",
+          "url": "https://gosurf.site/dragao-onca-bahia.html",
+          "importancia": "contexto",
+          "alerta": "7 eventos · renegociação 2026",
+          "readTime": "8 min"
+        },
+        {
+          "titulo": "Paraná — TCP / acordos 2025",
+          "url": "https://gosurf.site/dragao-onca-parana.html",
+          "importancia": "contexto",
+          "alerta": "Porto + acordos gêmeos na China",
+          "readTime": "6 min"
+        },
+        {
+          "titulo": "Rio Grande do Sul — State Grid",
+          "url": "https://gosurf.site/dragao-onca-rio-grande-do-sul.html",
+          "importancia": "contexto",
+          "alerta": "Par de controle da série · T-240",
+          "readTime": "9 min"
+        },
+        {
+          "titulo": "Santa Catarina — JMEV",
+          "url": "https://gosurf.site/dragao-onca-santa-catarina.html",
+          "importancia": "contexto",
+          "alerta": "Cortejo sem captura · 12ª UF",
+          "readTime": "5 min"
+        },
+        {
+          "titulo": "Amapá — controle",
+          "url": "https://gosurf.site/dragao-onca-amapa.html",
+          "importancia": "contexto",
+          "alerta": "UF de controle · Foz do Amazonas / CNPC",
+          "readTime": "4 min"
+        }
+      ]
+    },
+    {
+      "id": "observatorio",
+      "titulo": "Observatório / crime & corrupção",
+      "descricao": "Painel de indicadores e dossiês sobre crime organizado, corrupção e infraestrutura de captura.",
+      "accent": "var(--c-observatorio)",
+      "propriedade": {
+        "nome": "Observatório Civil BR",
+        "url": "https://observatorio-civil-br.vercel.app/",
+        "nota": "225+ artefatos · canais de pauta"
+      },
+      "itens": [
+        {
+          "titulo": "Transporte · Poder · PCC",
+          "url": "https://gosurf.site/transporte-poder-pcc.html",
+          "importancia": "critico",
+          "alerta": "Sobreposição Observatório × lawfare · cadeia documentada",
+          "readTime": "16 min"
+        },
+        {
+          "titulo": "TJMG × Banco Master",
+          "url": "https://gosurf.site/tjmg-master-blindagem-civil.html",
+          "importancia": "alto",
+          "alerta": "Blindagem civil · vítimas sem acesso",
+          "readTime": "14 min"
+        },
+        {
+          "titulo": "Mapa Mental — Operação Satiagraha",
+          "url": "https://gosurf.site/satiagraha.html",
+          "importancia": "alto",
+          "alerta": "Mercado financeiro × STF · leitura cruzada Gilmar",
+          "readTime": "14 min"
+        },
+        {
+          "titulo": "Arquitetura da Miséria",
+          "url": "https://gosurf.site/arquitetura-da-miseria.html",
+          "importancia": "contexto",
+          "alerta": "Diagnóstico estrutural de extração",
+          "readTime": "21 min"
+        }
+      ]
+    },
+    {
+      "id": "gilmar",
+      "titulo": "Gilmarmômetro",
+      "descricao": "Dossiês focados em condutas político-institucionais e padrões P01/P03/P05 no eixo STF.",
+      "accent": "var(--c-lawfare-2)",
+      "propriedade": {
+        "nome": "gilmarmometro (GitHub)",
+        "url": "https://github.com/araguaci/gilmarmometro",
+        "nota": "sameAs do hub · repositório"
+      },
+      "itens": [
+        {
+          "titulo": "Dossiê Consolidado 2008–2025",
+          "url": "https://gosurf.site/gilmar-mendes-dossie-consolidado.html",
+          "importancia": "critico",
+          "alerta": "152 eventos · IDP · CBF · J&F · padrões P1/P3/P5",
+          "readTime": "26 min"
+        },
+        {
+          "titulo": "Perfil Analítico — Gilmar Mendes em Fatos",
+          "url": "https://gosurf.site/gilmar-mendes-em-fatos.html",
+          "importancia": "alto",
+          "alerta": "HC · CPI 2025–2026 · síntese institucional",
+          "readTime": "13 min"
+        },
+        {
+          "titulo": "Além da Toga",
+          "url": "https://gosurf.site/alem-da-toga.html",
+          "importancia": "alto",
+          "alerta": "Condutas político-institucionais",
+          "readTime": "9 min"
+        },
+        {
+          "titulo": "Satiagraha × Gilmar Mendes",
+          "url": "https://gosurf.site/satiagraha.html",
+          "importancia": "contexto",
+          "alerta": "Mapa mental · operação 2004+",
+          "readTime": "14 min"
+        }
+      ]
+    },
+    {
+      "id": "fiscaliza",
+      "titulo": "Transparência fiscal",
+      "descricao": "Gastos públicos com fonte oficial. Ainda sem espelho dedicado no gosurf — a propriedade é a entrada.",
+      "accent": "var(--c-fiscaliza)",
+      "propriedade": {
+        "nome": "Fiscalizando a Janja",
+        "url": "https://fiscalizando-a-janja.vercel.app/",
+        "nota": "Viagens · CPGF · cartão · comitiva"
+      },
+      "itens": [
+        {
+          "titulo": "Dashboard Fiscalizando a Janja",
+          "url": "https://fiscalizando-a-janja.vercel.app/",
+          "importancia": "critico",
+          "alerta": "Sem fonte, não vira acusação · separar direto / contexto / Presidência",
+          "readTime": "ao vivo"
+        },
+        {
+          "titulo": "Arquitetura da Miséria",
+          "url": "https://gosurf.site/arquitetura-da-miseria.html",
+          "importancia": "contexto",
+          "alerta": "Leitura cruzada · arrecadação × pobreza",
+          "readTime": "21 min"
+        }
+      ]
+    },
+    {
+      "id": "gosurf",
+      "titulo": "Espelho gosurf",
+      "descricao": "Insights curtos e mapas derivados do corpus — acompanhar sem abrir o timeline inteiro.",
+      "accent": "var(--c-gosurf)",
+      "propriedade": {
+        "nome": "gosurf.site",
+        "url": "https://gosurf.site/",
+        "nota": "espelho + blog · pages.json"
+      },
+      "itens": [
+        {
+          "titulo": "Índice gosurf.site",
+          "url": "https://gosurf.site/",
+          "importancia": "alto",
+          "alerta": "Catálogo vivo · 180+ páginas",
+          "readTime": "—"
+        },
+        {
+          "titulo": "pages.json (fonte de curadoria)",
+          "url": "https://gosurf.site/pages.json",
+          "importancia": "contexto",
+          "alerta": "Feed estruturado usado neste mapa",
+          "readTime": "json"
+        },
+        {
+          "titulo": "O Brasil ao Contrário de Sun Tzu",
+          "url": "https://gosurf.site/brasil-ao-contrario-de-suntzu.html",
+          "importancia": "contexto",
+          "alerta": "Insight curto · mecanismo único de extração",
+          "readTime": "3 min"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa de artefatos — República Sequestrada</title>
+<meta name="description" content="Links do corpus por tema e importância: lawfare, Brasil×China, Observatório, Gilmarmômetro, transparência fiscal e espelho gosurf — com badges de alerta.">
+<link rel="canonical" href="https://republica-sequestrada-hub.vercel.app/artefatos">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mapa de artefatos — República Sequestrada">
+<meta property="og:description" content="Artefatos relacionados ao hub, organizados por tema e importância, com badges de alerta.">
+<meta property="og:url" content="https://republica-sequestrada-hub.vercel.app/artefatos">
+<meta property="og:image" content="https://republica-sequestrada-hub.vercel.app/icons/icon-512.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0a0d10">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon-180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/"><span class="seal-mark">RS</span>República Sequestrada</a>
+    <nav class="primary-nav">
+      <div class="nav-links">
+        <a href="/#propriedades">Propriedades</a>
+        <a href="/artefatos" aria-current="page">Artefatos</a>
+        <a href="/metodologia">Metodologia</a>
+        <a href="/sobre">Sobre</a>
+      </div>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Mapa de artefatos</span>
+      <h1>Por tema. Por gravidade.</h1>
+      <p class="thesis">Curadoria do hub apontando propriedades-filhas e leituras no gosurf.site — badges marcam o que é porta de entrada, o que exige atenção e o que é contexto.</p>
+      <p class="mapa-meta mono" id="mapa-atualizado" hidden></p>
+    </div>
+  </section>
+
+  <section class="mapa-legend-section">
+    <div class="container">
+      <div class="mapa-legend" aria-label="Legenda de importância">
+        <span class="alert-badge critico">critico</span>
+        <span class="legend-text">síntese, dossiê consolidado, PL estruturante</span>
+        <span class="alert-badge alto">alto</span>
+        <span class="legend-text">capítulo-chave, braço jurídico/diplomático</span>
+        <span class="alert-badge atencao">atencao</span>
+        <span class="legend-text">caso em evolução / recorte sensível</span>
+        <span class="alert-badge contexto">contexto</span>
+        <span class="legend-text">leitura de apoio, mapa mental, diagnóstico</span>
+      </div>
+      <nav class="theme-toc" id="theme-toc" aria-label="Temas"></nav>
+    </div>
+  </section>
+
+  <div id="mapa-artefatos" class="container mapa-root" aria-live="polite">
+    <p class="mapa-loading mono">Carregando mapa…</p>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>República Sequestrada</h4>
+        <p style="max-width:42ch">Hub de acesso ao corpus investigativo. Este mapa aponta — não republica — os dossiês.</p>
+      </div>
+      <div>
+        <h4>Projeto</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/artefatos">Artefatos</a></li>
+          <li><a href="/metodologia">Metodologia</a></li>
+          <li><a href="/sobre">Sobre</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Fontes</h4>
+        <ul>
+          <li><a href="https://gosurf.site/" target="_blank" rel="noopener">gosurf.site</a></li>
+          <li><a href="https://gosurf.site/pages.json" target="_blank" rel="noopener">pages.json</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span class="cc0-badge">⚖ CC0 1.0 — Domínio Público</span>
+      <span>Conteúdo investigativo · fins jornalísticos e de pesquisa · Artes do Sul Desenvolvimento Web</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/app.js"></script>
+<script src="/js/artefatos.js"></script>
+</body>
+</html>

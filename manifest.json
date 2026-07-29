@@ -1,7 +1,7 @@
 {
   "name": "República Sequestrada — Hub Investigativo",
   "short_name": "Rep. Sequestrada",
-  "description": "Hub de acesso ao corpus investigativo sobre captura institucional no Brasil: Lawfare Timeline, O Dragão e a Onça, Observatório Civil BR e gosurf.site. CC0, sem paywall, sem anúncios.",
+  "description": "Hub de acesso ao corpus investigativo sobre captura institucional no Brasil: Lawfare Timeline, O Dragão e a Onça, Observatório Civil BR, gosurf.site e Fiscalizando a Janja. CC0, sem paywall, sem anúncios.",
   "start_url": "/?source=pwa",
   "id": "/",
   "scope": "/",
@@ -18,9 +18,9 @@
     { "src": "/icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
+    { "name": "Artefatos", "url": "/artefatos" },
     { "name": "Lawfare Timeline", "url": "https://lawfare-timeline.vercel.app/" },
-    { "name": "O Dragão e a Onça", "url": "https://odragaoeaonca.vercel.app/" },
-    { "name": "Observatório Civil BR", "url": "https://observatorio-civil-br.vercel.app/" },
+    { "name": "Fiscalizando a Janja", "url": "https://fiscalizando-a-janja.vercel.app/" },
     { "name": "Metodologia", "url": "/metodologia" }
   ]
 }

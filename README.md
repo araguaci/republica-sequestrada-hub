@@ -1,5 +1,13 @@
 # República Sequestrada — Hub
 
+## 🛡️ Sentinel Status
+- **Status:** 🟢 Produção
+- **Tier:** B
+- **Health:** 85%
+- **Stack:** HTML, CSS, JS vanilla, PWA (service worker), Vercel
+
+---
+
 Portal de entrada para o ecossistema investigativo mantido por **@araguaci / Artes do Sul**. Não substitui nem republica nenhuma das quatro propriedades — aponta, resume e contextualiza.
 
 Site vivo (após deploy): `https://republica-sequestrada-hub.vercel.app/` (ajustar domínio conforme escolha final no Vercel).
@@ -13,17 +21,31 @@ Site estático puro — **sem etapa de build**, sem dependências de npm. HTML/C
 ├── index.html          # home: hero, grid de propriedades, stats, navegação, resumo metodológico
 ├── sobre.html
 ├── metodologia.html
+├── artefatos.html       # mapa por tema + badges de alerta → gosurf / propriedades
 ├── offline.html         # fallback do service worker
 ├── manifest.json        # PWA manifest
-├── sw.js                # service worker (cache-first assets, network-first status.json)
+├── sw.js                # service worker (cache-first assets, network-first status/artefatos.json)
 ├── status.json          # dados de contagem/atualização dos cards (v1 manual)
+├── artefatos.json       # curadoria do mapa de artefatos
 ├── robots.txt
 ├── sitemap.xml
 ├── vercel.json           # headers de cache
 ├── css/style.css
 ├── js/app.js             # nav mobile, registro do SW, banner de instalação, fetch de status.json
+├── js/artefatos.js       # render do mapa a partir de artefatos.json
 └── icons/                # gerados via gen_icons.py (Pillow) — selo/carimbo institucional
 ```
+
+## Local
+
+O `python -m http.server` **não** aplica `cleanUrls` do Vercel — `/artefatos` dá 404; use `/artefatos.html` ou:
+
+```bash
+python serve.py          # http://127.0.0.1:8000/
+python serve.py -p 8765
+```
+
+`serve.py` mapeia `/artefatos` → `artefatos.html` (idem `/sobre`, `/metodologia`).
 
 ## Deploy
 

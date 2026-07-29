@@ -10,17 +10,21 @@ e este projeto adere a [Semantic Versioning](https://semver.org/lang/pt-BR/).
 ### Added
 
 - Artigo X.com Articles do hub em `artigos/republica-sequestrada-hub-xarticle.md` (hero 1024×600).
+- Quinta propriedade no hub: **Fiscalizando a Janja** (`data-property="fiscaliza"`) — card, status.json, atalho PWA, sameAs e caminho “Transparência”.
+- Página **Mapa de artefatos** (`/artefatos`): temas, importância com badges de alerta, links para propriedades e gosurf — dados em `artefatos.json`, render em `js/artefatos.js`.
+- `serve.py` — servidor local com cleanUrls (`/artefatos` → `artefatos.html`), espelhando o Vercel.
 
 ### Fixed
 
 - Navegação para páginas internas quebrava com `ERR_FAILED`: `cleanUrls` no Vercel redireciona `*.html` → URL limpa (308), e o service worker interceptava a navegação com `redirect: manual`.
-- Precache do SW deixou de solicitar `*.html` (308 quebrava `cache.addAll`); passa a precachear `/sobre`, `/metodologia`, `/offline`.
+- Precache do SW deixou de solicitar `*.html` (308 quebrava `cache.addAll`); passa a precachear `/sobre`, `/metodologia`, `/artefatos`, `/offline`.
 - Handler de navegação do SW agora usa `fetch(..., { redirect: 'follow' })`.
 
 ### Changed
 
-- Links internos, canonicals, `sitemap.xml` e atalho do `manifest.json` alinhados às URLs limpas (`/metodologia`, `/sobre`).
-- Cache do service worker bumpado para `rs-hub-v2` (invalida caches antigos nos clientes).
+- Links internos, canonicals, `sitemap.xml` e atalho do `manifest.json` alinhados às URLs limpas (`/metodologia`, `/sobre`, `/artefatos`).
+- Cache do service worker bumpado para `rs-hub-v3`.
+- Copy da home: “Cinco frentes” / “Cinco caminhos de entrada”.
 
 ## [1.0.0] — 2026-07-27
 
