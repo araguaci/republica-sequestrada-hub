@@ -385,7 +385,14 @@ footer a:hover{ color: var(--text); }
   padding-top: 22px;
   display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
   font-family: var(--font-mono); font-size: 12px; color: var(--text-faint);
+  align-items: center;
 }
+.footer-legal a{
+  color: var(--seal);
+  text-decoration: none;
+  font-size: inherit;
+}
+.footer-legal a:hover{ color: var(--gold); }
 .cc0-badge{
   display: inline-flex; align-items: center; gap: 6px;
   border: 1px solid var(--gold); color: var(--gold);

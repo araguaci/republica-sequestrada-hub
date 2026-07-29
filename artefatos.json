@@ -324,17 +324,17 @@
           "readTime": "ao vivo"
         },
         {
-          "titulo": "§ Rotulagem — 7 entradas",
+          "titulo": "§ Rotulagem — 11 entradas",
           "url": "https://sabor-brazil.vercel.app/",
           "importancia": "alto",
-          "alerta": "Calabresa tipo · sabor chocolate · mistura láctea · bebida láctea…",
+          "alerta": "Calabresa tipo · sabor chocolate · INSS · néctar vs suco · sabor café…",
           "readTime": "catálogo"
         },
         {
-          "titulo": "§ Regulatório & institucional — 2 entradas",
+          "titulo": "§ Regulatório & institucional — 5 entradas",
           "url": "https://sabor-brazil.vercel.app/",
           "importancia": "atencao",
-          "alerta": "Casos contestados / institucionais com fonte",
+          "alerta": "E32 · bets · despacho Moraes/IA · AGU/INSS",
           "readTime": "catálogo"
         }
       ]

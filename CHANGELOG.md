@@ -13,7 +13,8 @@ e este projeto adere a [Semantic Versioning](https://semver.org/lang/pt-BR/).
 - Quinta propriedade no hub: **Fiscalizando a Janja** (`data-property="fiscaliza"`) — card, status.json, atalho PWA, sameAs e caminho “Transparência”.
 - Página **Mapa de artefatos** (`/artefatos`): temas, importância com badges de alerta, links para propriedades e gosurf — dados em `artefatos.json`, render em `js/artefatos.js`.
 - `serve.py` — servidor local com cleanUrls (`/artefatos` → `artefatos.html`), espelhando o Vercel.
-- Sexta propriedade: **[Sabor Brazil](https://sabor-brazil.vercel.app/)** (`data-property="sabor"`) — rotulagem/regulatório, card, status, caminho “Rotulagem”, tema no mapa de artefatos.
+- Sexta propriedade: **[Sabor Brazil](https://sabor-brazil.vercel.app/)** (`data-property="sabor"`) — rotulagem/regulatório/institucional, card, status, caminho “Rotulagem”, tema no mapa (contagem atualizada: 16 entradas).
+- Rodapé: crédito **Desenvolvido por [@artesdosul](https://www.artesdosul.com/)** em home, Sobre, Metodologia e Artefatos.
 
 ### Fixed
 
