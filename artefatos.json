@@ -1,5 +1,5 @@
 {
-  "atualizado": "29/07/2026",
+  "atualizado": "05/08/2026",
   "fonte": "https://gosurf.site/pages.json",
   "temas": [
     {
@@ -14,11 +14,32 @@
       },
       "itens": [
         {
+          "titulo": "República Capturada — Dashboard Investigativo",
+          "url": "https://gosurf.site/republica-capturada.html",
+          "importancia": "critico",
+          "alerta": "Greenwashing · Carbono Oculto · Compliance Zero · conexões Lava Jato",
+          "readTime": "23 min"
+        },
+        {
+          "titulo": "Dashboard Padrões × Operações Anticorrupção",
+          "url": "https://gosurf.site/padroes-sistemicos-dashboard",
+          "importancia": "critico",
+          "alerta": "Matriz interativa P1–P12 · dados do Lawfare Timeline · original em /padroes-sistemicos.html",
+          "readTime": "dashboard"
+        },
+        {
           "titulo": "Arquitetura Sistêmica P01–P12 — Método e Ancoragem",
           "url": "https://gosurf.site/arquitetura-sistemica-p01-p12.html",
           "importancia": "critico",
           "alerta": "Padrões do corpus com ancoragem verificada — porta de entrada metodológica",
           "readTime": "14 min"
+        },
+        {
+          "titulo": "Mestre: Padrões × Operações Anticorrupção — Dossiê 2026",
+          "url": "https://gosurf.site/padroes-sistemicos-dashboard.html",
+          "importancia": "alto",
+          "alerta": "10 padrões · 25 anos · leitura transversal do corpus",
+          "readTime": "22 min"
         },
         {
           "titulo": "Arquitetura da Miséria — Dossiê Estrutural",
@@ -208,6 +229,27 @@
       },
       "itens": [
         {
+          "titulo": "República Capturada — Dashboard Investigativo",
+          "url": "https://gosurf.site/republica-capturada.html",
+          "importancia": "critico",
+          "alerta": "Painel forense autônomo · operações cruzadas · fontes 01–16",
+          "readTime": "23 min"
+        },
+        {
+          "titulo": "Operação Carbono Oculto — Mapa Forense",
+          "url": "https://gosurf.site/carbono-oculto.html",
+          "importancia": "critico",
+          "alerta": "Infra financeira compartilhada · elo do dashboard RC",
+          "readTime": "17 min"
+        },
+        {
+          "titulo": "Banco Master: Too Big to Investigate",
+          "url": "https://gosurf.site/banco-master-too-big.html",
+          "importancia": "alto",
+          "alerta": "Impunidade sistêmica · cruza com TJMG × Master",
+          "readTime": "14 min"
+        },
+        {
           "titulo": "Transporte · Poder · PCC",
           "url": "https://gosurf.site/transporte-poder-pcc.html",
           "importancia": "critico",
@@ -342,14 +384,28 @@
     {
       "id": "gosurf",
       "titulo": "Espelho gosurf",
-      "descricao": "Insights curtos e mapas derivados do corpus — acompanhar sem abrir o timeline inteiro.",
+      "descricao": "Espelho central: dashboard República Capturada, padrões sistêmicos e insights curtos — acompanhar sem abrir o timeline inteiro.",
       "accent": "var(--c-gosurf)",
       "propriedade": {
         "nome": "gosurf.site",
         "url": "https://gosurf.site/",
-        "nota": "espelho + blog · pages.json"
+        "nota": "Dashboard RC · 180+ páginas · pages.json"
       },
       "itens": [
+        {
+          "titulo": "República Capturada — Dashboard Investigativo",
+          "url": "https://gosurf.site/republica-capturada.html",
+          "importancia": "critico",
+          "alerta": "Artefato premium · entrada recomendada ao espelho",
+          "readTime": "23 min"
+        },
+        {
+          "titulo": "Mestre: Padrões × Operações Anticorrupção — Dossiê 2026",
+          "url": "https://gosurf.site/padroes-sistemicos-dashboard.html",
+          "importancia": "alto",
+          "alerta": "Dashboard de padrões P1–P10 · complemento do RC",
+          "readTime": "22 min"
+        },
         {
           "titulo": "Índice gosurf.site",
           "url": "https://gosurf.site/",

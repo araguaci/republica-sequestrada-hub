@@ -9,12 +9,15 @@ e este projeto adere a [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
 ### Added
 
+- Curadoria gosurf/RC em `artefatos.json`: **República Capturada**, **Carbono Oculto**, **Banco Master Too Big** (Observatório); **Padrões Sistêmicos Dashboard** (Lawfare + gosurf); datas e `status.json` do card gosurf atualizados (05/08/2026).
+
 - Artigo X.com Articles do hub em `artigos/republica-sequestrada-hub-xarticle.md` (hero 1024×600).
 - Quinta propriedade no hub: **Fiscalizando a Janja** (`data-property="fiscaliza"`) — card, status.json, atalho PWA, sameAs e caminho “Transparência”.
 - Página **Mapa de artefatos** (`/artefatos`): temas, importância com badges de alerta, links para propriedades e gosurf — dados em `artefatos.json`, render em `js/artefatos.js`.
 - `serve.py` — servidor local com cleanUrls (`/artefatos` → `artefatos.html`), espelhando o Vercel.
 - Sexta propriedade: **[Sabor Brazil](https://sabor-brazil.vercel.app/)** (`data-property="sabor"`) — rotulagem/regulatório/institucional, card, status, caminho “Rotulagem”, tema no mapa (contagem atualizada: 16 entradas).
 - Rodapé: crédito **Desenvolvido por [@artesdosul](https://www.artesdosul.com/)** em home, Sobre, Metodologia e Artefatos.
+- `/metodologia`: link para o [dashboard Padrões × Operações](https://gosurf.site/padroes-sistemicos-dashboard) (espelho; original em [lawfare-timeline `/padroes-sistemicos.html`](https://lawfare-timeline.vercel.app/padroes-sistemicos.html)).
 
 ### Fixed
 
