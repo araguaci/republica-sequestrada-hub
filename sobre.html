@@ -1,91 +1,104 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sobre — República Sequestrada</title>
-<meta name="description" content="Missão, manutenção e princípio de licenciamento CC0 do hub República Sequestrada e do corpus investigativo que ele reúne.">
-<link rel="canonical" href="https://republica-sequestrada-hub.vercel.app/sobre">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Sobre — República Sequestrada">
-<meta property="og:description" content="Missão, manutenção e princípio de licenciamento CC0 do hub República Sequestrada.">
-<meta property="og:url" content="https://republica-sequestrada-hub.vercel.app/sobre">
-<meta property="og:image" content="https://republica-sequestrada-hub.vercel.app/icons/icon-512.png">
-<meta property="og:locale" content="pt_BR">
-<meta name="twitter:card" content="summary">
-<link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#0a0d10">
-<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon-180.png">
-<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
-<link rel="stylesheet" href="/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre — República Sequestrada</title>
+  <meta name="description"
+    content="Missão, manutenção e princípio de licenciamento CC0 do hub República Sequestrada e do corpus investigativo que ele reúne.">
+  <link rel="canonical" href="https://republica-sequestrada-hub.vercel.app/sobre">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sobre — República Sequestrada">
+  <meta property="og:description"
+    content="Missão, manutenção e princípio de licenciamento CC0 do hub República Sequestrada.">
+  <meta property="og:url" content="https://republica-sequestrada-hub.vercel.app/sobre">
+  <meta property="og:image" content="https://republica-sequestrada-hub.vercel.app/icons/icon-512.png">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#0a0d10">
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon-180.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+  <link rel="stylesheet" href="/css/style.css">
 </head>
+
 <body>
 
-<header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="/"><span class="seal-mark">RS</span>República Sequestrada</a>
-    <nav class="primary-nav">
-      <div class="nav-links">
-        <a href="/#propriedades">Propriedades</a>
-        <a href="/artefatos">Artefatos</a>
-        <a href="/metodologia">Metodologia</a>
-        <a href="/sobre" aria-current="page">Sobre</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/"><span class="seal-mark">RS</span>República Sequestrada</a>
+      <nav class="primary-nav">
+        <div class="nav-links">
+          <a href="/#propriedades">Propriedades</a>
+          <a href="/artefatos">Artefatos</a>
+          <a href="/metodologia">Metodologia</a>
+          <a href="/sobre" aria-current="page">Sobre</a>
+        </div>
+      </nav>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Sobre o projeto</span>
+        <h1>Um corpus, não uma marca</h1>
+        <p class="thesis">Este hub existe para que o trabalho seja encontrado — não para ser encontrado por si.</p>
       </div>
-    </nav>
-    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
-  </div>
-</header>
+    </section>
 
-<main>
-  <section class="page-hero">
+    <section>
+      <div class="container prose">
+        <h2>Missão</h2>
+        <p>O lawfare-timeline e as propriedades que ele originou documentam captura institucional no Brasil —
+          concentração de papéis incompatíveis, uso de fundos públicos como vetor, prescrição estratégica, cooperação
+          extrajudicial entre Estado e mercado. O objetivo é estrutural, não pessoal: mapear mecanismos, não atribuir
+          intenção a indivíduos.</p>
+
+        <h2>Quem mantém</h2>
+        <p>O corpus é mantido por <strong>Artes do Sul Desenvolvimento Web</strong> (@araguaci), como mantenedor único,
+          sem redação, sem financiamento institucional e sem monetização. Todo o desenvolvimento — corpus, dashboards,
+          este hub — segue o mesmo padrão de publicação: código e dados abertos, deploy público, sem áreas pagas.</p>
+
+        <h2>Por que CC0</h2>
+        <p>Licenciar sob CC0 1.0 Universal (domínio público) não é apenas uma preferência ética — é um princípio
+          metodológico. Monetizar o corpus replicaria o mecanismo de paywall que o próprio corpus documenta como padrão
+          sistêmico (P12 — Paywall Existencial). Um projeto que denuncia extração não pode operar por extração.</p>
+
+        <h2>Contato e colaboração</h2>
+        <p>Sugestões de pauta, correções factuais e propostas de melhoria são bem-vindas via GitHub, seguindo o mesmo
+          padrão de templates de issue já usado no Observatório Civil BR:</p>
+        <ul>
+          <li><strong>Sugerir Pauta</strong> — indicar evento ou caso ainda não coberto</li>
+          <li><strong>Reportar Ocorrência</strong> — apontar erro factual, categorização incorreta ou classificação
+            evidencial equivocada</li>
+          <li><strong>Propor Melhoria</strong> — sugestões de estrutura, schema ou navegação</li>
+        </ul>
+        <p><a href="https://github.com/araguaci/lawfare-timeline/issues" target="_blank" rel="noopener"
+            class="btn btn-primary">Abrir uma issue no GitHub →</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
     <div class="container">
-      <span class="eyebrow">Sobre o projeto</span>
-      <h1>Um corpus, não uma marca</h1>
-      <p class="thesis">Este hub existe para que o trabalho seja encontrado — não para ser encontrado por si.</p>
+      <div class="footer-legal">
+        <span class="cc0-badge">⚖ CC0 1.0 — Domínio Público</span>
+        <span>Conteúdo investigativo · fins jornalísticos e de pesquisa</span>
+        <span>Desenvolvido por <a href="https://www.artesdosul.com/" target="_blank"
+            rel="noopener">@artesdosul</a></span>
+        <div id="ads-counter"></div>
+      </div>
+      <script defer src="https://stats.artesdosul.com/v.js" data-site="dppkkOMtyYW2dsIVM13v"
+        data-key="pk_8f1ef563096cf823a14744d47809eb5a"></script>
+      <script defer src="https://stats.artesdosul.com/c.js" data-site="dppkkOMtyYW2dsIVM13v"
+        data-key="pk_8f1ef563096cf823a14744d47809eb5a" data-target="#ads-counter"></script>
     </div>
-  </section>
+  </footer>
 
-  <section>
-    <div class="container prose">
-      <h2>Missão</h2>
-      <p>O lawfare-timeline e as propriedades que ele originou documentam captura institucional no Brasil — concentração de papéis incompatíveis, uso de fundos públicos como vetor, prescrição estratégica, cooperação extrajudicial entre Estado e mercado. O objetivo é estrutural, não pessoal: mapear mecanismos, não atribuir intenção a indivíduos.</p>
-
-      <h2>Quem mantém</h2>
-      <p>O corpus é mantido por <strong>Artes do Sul Desenvolvimento Web</strong> (@araguaci), como mantenedor único, sem redação, sem financiamento institucional e sem monetização. Todo o desenvolvimento — corpus, dashboards, este hub — segue o mesmo padrão de publicação: código e dados abertos, deploy público, sem áreas pagas.</p>
-
-      <h2>Por que CC0</h2>
-      <p>Licenciar sob CC0 1.0 Universal (domínio público) não é apenas uma preferência ética — é um princípio metodológico. Monetizar o corpus replicaria o mecanismo de paywall que o próprio corpus documenta como padrão sistêmico (P12 — Paywall Existencial). Um projeto que denuncia extração não pode operar por extração.</p>
-
-      <h2>Contato e colaboração</h2>
-      <p>Sugestões de pauta, correções factuais e propostas de melhoria são bem-vindas via GitHub, seguindo o mesmo padrão de templates de issue já usado no Observatório Civil BR:</p>
-      <ul>
-        <li><strong>Sugerir Pauta</strong> — indicar evento ou caso ainda não coberto</li>
-        <li><strong>Reportar Ocorrência</strong> — apontar erro factual, categorização incorreta ou classificação evidencial equivocada</li>
-        <li><strong>Propor Melhoria</strong> — sugestões de estrutura, schema ou navegação</li>
-      </ul>
-      <p><a href="https://github.com/araguaci/lawfare-timeline/issues" target="_blank" rel="noopener" class="btn btn-primary">Abrir uma issue no GitHub →</a></p>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="container">
-    <div class="footer-legal">
-      <span class="cc0-badge">⚖ CC0 1.0 — Domínio Público</span>
-      <span>Conteúdo investigativo · fins jornalísticos e de pesquisa</span>
-      <span>Desenvolvido por <a href="https://www.artesdosul.com/" target="_blank" rel="noopener">@artesdosul</a></span>
-      <div id="ads-counter"></div>
-    </div>
-    <script defer src="https://stats.artesdosul.com/v.js"
-      data-site="Ag6Bdjf8uXkpnAms3paV"
-      data-key="pk_890e202ab0b32a2b367725f5bb6cc9bd"></script>
-    <script defer src="https://stats.artesdosul.com/c.js"
-      data-site="Ag6Bdjf8uXkpnAms3paV"
-      data-key="pk_890e202ab0b32a2b367725f5bb6cc9bd"
-      data-target="#ads-counter"></script>
-  </div>
-</footer>
-
-<script src="/js/app.js"></script>
+  <script src="/js/app.js"></script>
 </body>
+
 </html>
