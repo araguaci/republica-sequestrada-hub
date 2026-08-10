@@ -4,7 +4,7 @@
 //  - network-first com fallback de cache para dados dinâmicos (status.json, artefatos.json)
 //  - fallback de navegação para /offline quando não há rede nem cache
 
-const VERSION = 'rs-hub-v3';
+const VERSION = 'rs-hub-v4';
 const STATIC_CACHE = VERSION + '-static';
 const DATA_CACHE = VERSION + '-data';
 
